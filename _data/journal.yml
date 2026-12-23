@@ -10,15 +10,15 @@
 
 - year: null
   status: in preparation
-  ref: "Violeau, D., *A relaxed variational derivation of the Serre–Green–Naghdi equations with bottom friction over an arbitrarily moving bed*, J. Fluid Mech."
+  ref: "Chatzis, K., Violeau, D., *[title to be defined]*."
+
+- year: null
+  status: in preparation
+  ref: "Yahyaoui, A., Debenest, G., Violeau, D., *[title to be defined]*."
 
 - year: null
   status: in preparation
   ref: "Violeau, D., Papoutsellis, C., *A family of dispersive shallow-water models with power-law velocity profiles: solitary waves, stability thresholds and wave breaking*."
-
-- year: null
-  status: in preparation
-  ref: "Violeau, D., Bourban, S., *A Two-dimensional analytical model of offshore wind surge*, Coast. Eng. J."
 
 - year: null
   status: in preparation
@@ -30,11 +30,11 @@
 
 - year: null
   status: in preparation
-  ref: "Jouy, B., Violeau, D., Ricchiuto, M., Gueguen, N., *New experimental data on Favre waves in channels. Part II: prismatic, trapezoidal sectional and non-prismatic channels*, J. Hydr. Res."
+  ref: "Jouy, B., Violeau, D., Ricchiuto, M., Gueguen, N., *New experimental data on Favre waves in channels. Part II: rectangular cross-section channel with an abrupt widening*, J. Hydr. Res."
 
 - year: null
   status: in preparation
-  ref: "Jouy, B., Violeau, D., Ricchiuto, M., Gueguen, N., *New experimental data on Favre waves in channels. Part I: prismatic, rectangular sectional channel*, J. Hydr. Res."
+  ref: "Jouy, B., Violeau, D., Ricchiuto, M., Gueguen, N., *New experimental data on Favre waves in channels. Part I: prismatic rectangular and trapezoidal cross-section channels*, J. Hydr. Res."
 
 - year: null
   status: in preparation
@@ -47,10 +47,6 @@
 - year: null
   status: submitted
   ref: "Yahyaoui, A., Constantinescu, G., Fonty, T., Violeau, D., K., Simonin, O., Debenest, G., *Validation of a Darcy–Brinkman–Forchheimer porosity model in a free-surface flow framework*, J. Hydr. Res."
-
-- year: null
-  status: submitted
-  ref: "Violeau, D., *Oblique reflection, refraction and shoaling of long waves at a continental shelf break with linear bottom friction*, Wave Motion."
 
 - year: null
   status: submitted

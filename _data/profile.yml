@@ -43,11 +43,11 @@ featured:
 # Key figures shown as tiles under the header (update once a year)
 metrics_date: "October 2026"
 metrics:
-  - value: "5,411"
+  - value: "5,493"
     label: "citations (Google Scholar)"
   - value: "31"
     label: "h-index"
-  - value: "84"
+  - value: "83"
     label: "journal papers"
   - value: "16"
     label: "PhD students supervised"

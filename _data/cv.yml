@@ -183,12 +183,12 @@ communities:
     items:
       - "IAHR Fellow, nominated in 2023"
       - "Chair of the Nominating Committee, 2023"
-      - "Chair of the Water Monographs Task Force, 2020 – present"
+      - "Chair of the Water Monographs Task Force, 2020 – 2026"
       - "Task Force on Gender Equity and Diversity, 2019 – present"
       - "Council member, 2014 – 2015 and 2018 – 2021"
       - "Associate Editor, *Journal of Hydraulic Research*, 2015 – 2021"
       - "Committee on Fluid Mechanics, member of the leading team, 2020 – present"
-      - "Committee on IAHR Publications, member of the leading team, 2020 – present"
+      - "Committee on IAHR Publications, member of the leading team, 2020 – 2026"
       - "Innovation and Professional Development, Vice-Chair, 2016 – 2019"
       - "Maritime Hydraulics Section, Secretary, 2006 – 2007"
   - org: "SPHERIC — SPH rEsearch and engineeRing International Community"
@@ -276,9 +276,6 @@ teaching:
 #  Talks
 # ------------------------------------------------------------------
 invited_lectures:
-  - title: "Enhancing frequency dispersive properties of depth-averaged free surface models from a variational perspective"
-    where: "FluidConnect Conference, Paris"
-    when: "Nov. 2026"
   - title: "The use of SPH in environmental and industrial hydraulics"
     where: "Mathias 2016 conference, Paris"
     when: "Oct. 2016"
@@ -305,6 +302,9 @@ invited_lectures:
     when: "Jun. 2013"
 
 seminars:
+  - title: "The SGN(n) family of weakly dispersive wave models"
+    where: "LHSV, France"
+    when: "Dec. 2026"
   - title: "Progrès dans la compréhension physique et dans la modélisation numérique des ondes de surface dans les canaux de production hydroélectrique"
     where: "EDF, France"
     when: "Mar. 2026"

@@ -8,7 +8,17 @@
 # Always keep ref between double quotes.
 
 - year: 2027
+  status: in preparation
+  ref: "Violeau, D. (2027), *A family of depth-averaged equations for weakly-dispersive free-surface water waves with enhanced dispersive properties*, Proc. Metamaterials and Solid–Fluid Interaction, Siracusa, Italy."
+
+- year: 2027
   ref: "Violeau, D. (2027), *Long wave reflection at a straight coast with bottom friction*, Proc. IAHR World Congress 2027, Bari, Italy."
+
+- year: 2027
+  ref: "Sircat, D., Violeau, D., Ricchiuto, M., Jouy, B., Le, M.-H. (2027), *A section-averaged model for dispersive waves in channels with exact kinematic properties*, Proc. IAHR World Congress 2027, Bari, Italy."
+
+- year: 2027
+  ref: "Jouy, B., Ricchiuto, M., Le, M.-H., Violeau, D. (2027), *A one-dimensional model for channel weakly dispersive waves with breaking*, Proc. IAHR World Congress 2027, Bari, Italy."
 
 - year: 2027
   ref: "Dufour, C., Degand, V., Oger, G., Michel, J., Le Touzé, D., Hermange, C., Violeau, D. (2027), *A Stabilization procedure for explicitly coupled ISPH/rigid body interaction*, Proc. 19th Int. SPHERIC Workshop, Rome, Italy."

@@ -7,16 +7,16 @@
 summary:
   date: "October 2026"
   lines:
-    - "5,411 citations (2,313 since 2021), h-index 31, i10-index 61 — Google Scholar"
-    - "h-index excluding self-citations: 25 — Scopus"
+    - "5,493 citations (2,384 since 2021), h-index 31, i10-index 63 — Google Scholar"
+    - "h-index excluding self-citations: 26 — Scopus"
     - "3 books and 1 monograph · 2 book chapters · 1 lecture book"
-    - "84 journal papers · 125 conference papers · 28 bulletin and colloquium papers"
+    - "83 journal papers · 128 conference papers · 28 bulletin and colloquium papers"
     - "7 proceedings and journal special issues as editor · 70+ engineering and research reports for EDF"
 
 books:
   - year: null
     status: in preparation
-    ref: "Violeau, D. et al., *Hydraulics for Engineers*."
+    ref: "Violeau, D. et al., *Fluid Mechanics for Scientists and Engineers*."
   - year: null
     ref: "Violeau, D., *Some basic mathematics and physics required for a good understanding of the Fluid Mechanics course*, Lecture book, École nationale des ponts et chaussées."
     url: ""
