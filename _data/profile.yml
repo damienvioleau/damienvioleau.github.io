@@ -49,8 +49,8 @@ metrics:
     label: "h-index"
   - value: "83"
     label: "journal papers"
-  - value: "16"
-    label: "PhD students supervised"
+  - value: "Ippen Award"
+    label: "IAHR, 2015"
   - value: "Top 2%"
     label: "Stanford/Elsevier list, #691 of 68,664"
 
